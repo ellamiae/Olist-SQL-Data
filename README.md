@@ -1,5 +1,7 @@
 # Olist SQL Data Analysis
 
+SQL Server Data Analysis Project using Brazilian E-commerce Olist Dataset.
+
 ## Project Overview
 This project focuses on analyzing the Brazilian E-commerce Olist dataset using Microsoft SQL Server.
 
